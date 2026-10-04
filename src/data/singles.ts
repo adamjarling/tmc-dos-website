@@ -17,6 +17,16 @@ export type Single = {
 
 export const singles: Single[] = [
   {
+    title: 'Talk to Me',
+    year: '2026',
+    cover: 'midnight-calls_talk-to-me.png',
+    links: {
+      spotify: 'https://open.spotify.com/track/0eGRJYL4Cnj6CsxrxbNbhv',
+      apple: 'https://music.apple.com/us/album/talk-to-me/6806083767?i=6806083768',
+      youtube: 'https://music.youtube.com/watch?v=giPkackvSd0',
+    },
+  },
+  {
     title: 'Winter Song',
     year: '2026',
     cover: 'midnight-calls_winter-song.png',
