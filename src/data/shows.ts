@@ -1164,6 +1164,44 @@ export const shows: Show[] = [
     },
   },
   {
+    datetime: "2026-09-26T14:00:00",
+    venue: {
+      name: "Thirsty Beaver",
+      city: "Crestwood",
+      stateProvince: "IL",
+      country: "USA",
+      url: {
+        facebook: "https://www.facebook.com/thirstybeavercrestwood/",
+        website: "https://www.thirstybeaverpubandgrub.com/",
+      },
+    },
+    url: {
+      facebook: "",
+      image: "",
+      ticket: "",
+    },
+  },
+  {
+    datetime: "2026-10-10T20:00:00",
+    notes: "w/ Gerhart",
+    poster: "/posters/2026-10-10-austens.jpg",
+    venue: {
+      name: "Austin Community Tavern",
+      city: "Steger",
+      stateProvince: "IL",
+      country: "USA",
+      url: {
+        facebook: "https://www.facebook.com/austincommunitytavern",
+        website: "https://austincommunitytavern.com/",
+      },
+    },
+    url: {
+      facebook: "",
+      image: "",
+      ticket: "",
+    },
+  },
+  {
     datetime: "2026-10-30T20:00:00",
     notes: "w/ The Cle Elum and The Handcuffs",
     poster: "/posters/2026-10-30-reggies.jpg",
