@@ -1,0 +1,41 @@
+---
+import { useTranslations, type Locale } from '../i18n/ui';
+import { albumChips } from '../data/album';
+
+const locale = (Astro.currentLocale ?? 'en') as Locale;
+const t = useTranslations(locale);
+---
+
+<aside class="release-banner" aria-label={t('releaseBanner.headline')}>
+  <div class="container release-banner-inner">
+    <div class="release-banner-text">
+      <span class="mag-label">{t('releaseBanner.eyebrow')}</span>
+      <p class="release-banner-headline">{t('releaseBanner.headline')}</p>
+      <p class="release-banner-body">{t('releaseBanner.body')}</p>
+    </div>
+    <div class="release-banner-actions">
+      {albumChips.map((c) => (
+        <a href={c.href} target="_blank" rel="noopener" class="btn-filled">{c.label}</a>
+      ))}
+    </div>
+  </div>
+</aside>
+
+<style>
+  .release-banner {
+    background: var(--bg2);
+    border-top: 1px solid var(--pink);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 0;
+  }
+  .release-banner-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px 40px; flex-wrap: wrap;
+  }
+  .release-banner-headline {
+    font-family: var(--hf); font-size: clamp(28px, 4vw, 44px);
+    letter-spacing: 2px; line-height: 1; margin: 6px 0 8px;
+  }
+  .release-banner-body { color: var(--muted); font-size: 15px; max-width: 520px; }
+  .release-banner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+</style>

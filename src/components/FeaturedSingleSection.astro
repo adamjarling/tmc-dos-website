@@ -2,30 +2,15 @@
 import { Image } from 'astro:assets';
 import { useTranslations, type Locale } from '../i18n/ui';
 import { videos } from '../data/videos';
-import { singles } from '../data/singles';
+import { album, albumChips } from '../data/album';
+import dosCover from '../assets/album-art/dos-album-cover.jpeg';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
 const t = useTranslations(locale);
 
 const featuredVideo = videos[0];
-const featuredSingle = singles[0];
 
-const coverModules = import.meta.glob<{ default: ImageMetadata }>(
-  '../assets/covers/*.{jpg,jpeg,png}',
-  { eager: true },
-);
-const coverByName = Object.fromEntries(
-  Object.entries(coverModules).map(([path, mod]) => [path.split('/').pop()!, mod.default]),
-);
-const cover = featuredSingle.cover ? coverByName[featuredSingle.cover] : undefined;
-
-type Chip = { label: string; href: string };
-const streamChips: Chip[] = featuredSingle.links ? [
-  featuredSingle.links.spotify  && { label: 'Spotify',     href: featuredSingle.links.spotify },
-  featuredSingle.links.apple    && { label: 'Apple Music', href: featuredSingle.links.apple },
-  featuredSingle.links.bandcamp && { label: 'Bandcamp',    href: featuredSingle.links.bandcamp },
-  featuredSingle.links.youtube  && { label: 'YouTube',     href: featuredSingle.links.youtube },
-].filter((c): c is Chip => Boolean(c)) : [];
+const streamChips = albumChips;
 ---
 
 <section class="section featured-single-section">
@@ -47,13 +32,11 @@ const streamChips: Chip[] = featuredSingle.links ? [
       <div class="featured-single-text">
         <span class="mag-label">{t('music.featuredSingleLabel')}</span>
         <div class="featured-single-body">
-          {cover && (
-            <div class="featured-single-cover">
-              <Image src={cover} alt={featuredSingle.title} widths={[160, 320]} />
-            </div>
-          )}
+          <div class="featured-single-cover">
+            <Image src={dosCover} alt="DOS — The Midnight Calls" widths={[160, 320]} />
+          </div>
           <div>
-            <h3 class="featured-single-title">{featuredSingle.title}</h3>
+            <h3 class="featured-single-title">{album.title}</h3>
             <p class="featured-single-artist">The Midnight Calls</p>
             {streamChips.length > 0 && (
               <div class="featured-single-chips">

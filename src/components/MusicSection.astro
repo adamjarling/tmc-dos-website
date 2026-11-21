@@ -4,6 +4,7 @@ import { useTranslations, type Locale } from '../i18n/ui';
 import { singles } from '../data/singles';
 import { tracks } from '../data/tracks';
 import { streamLinks, socials } from '../data/socials';
+import { album, type StreamChip } from '../data/album';
 import dosCover from '../assets/album-art/dos-album-cover.jpeg';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
@@ -21,13 +22,12 @@ const albumSchema = {
   datePublished: '2026',
   recordLabel: 'Kingsize Sound Labs',
   image: 'https://themidnightcalls.com/og-image.jpeg',
-  url: socials.bandcamp,
+  url: album.links.spotify,
   numTracks: tracks.length,
   track: tracks.map((track, i) => ({
     '@type': 'MusicRecording',
     name: track.title,
     position: i + 1,
-    ...(track.youtubeId ? { url: `https://www.youtube.com/watch?v=${track.youtubeId}` } : {}),
   })),
 };
 
@@ -52,7 +52,7 @@ const coverByName = Object.fromEntries(
 
     <div class="album-feature">
       <div class="album-feature-art">
-        <a href={socials.bandcamp} target="_blank" rel="noopener">
+        <a href={album.links.spotify} target="_blank" rel="noopener">
           <Image src={dosCover} alt="DOS — The Midnight Calls" class="album-feature-img" widths={[320, 520, 1040]} />
         </a>
       </div>
@@ -61,41 +61,29 @@ const coverByName = Object.fromEntries(
         <h3 class="album-feature-title">DOS</h3>
         <p class="album-feature-sub" set:html={t('music.albumSub')}></p>
         <p class="album-feature-body" set:html={t('music.albumBody')}></p>
-        <div class="album-feature-cta">
-          <a href={socials.bandcamp} target="_blank" rel="noopener" class="btn-filled" style="font-size:14px;padding:14px 36px;">
-            {t('music.orderCta')}
-          </a>
-        </div>
         <div class="album-feature-stream">
           <p class="stream-note">{t('music.streamNote')}</p>
           <div class="stream-row">
             {streamLinks.map((s) => (
-              <a href={s.url} target={s.url !== '#' ? '_blank' : undefined} rel="noopener" class="stream-chip">
+              <a href={s.url} target="_blank" rel="noopener" class="btn-filled">
                 {s.name}
               </a>
             ))}
           </div>
+        </div>
+        <div class="album-feature-cta">
+          <a href={socials.bandcamp} target="_blank" rel="noopener" class="stream-chip">
+            {t('music.orderCta')}
+          </a>
         </div>
 
         <!-- Track listing -->
         <div class="tracklist">
           <p class="stream-note" style="margin-top:32px;margin-bottom:12px">Track Listing</p>
           {tracks.map((track, i) => (
-            <div class="track-row" style={track.available ? '' : 'opacity:0.35'}>
+            <div class="track-row">
               <span class="track-num">{String(i + 1).padStart(2, '0')}</span>
               <span class="track-name">{track.title.toUpperCase()}</span>
-              {track.available && track.youtubeId && (
-                <a href={`https://www.youtube.com/watch?v=${track.youtubeId}`}
-                   target="_blank" rel="noopener" class="stream-chip" style="font-size:10px;padding:5px 10px;">
-                  Stream
-                </a>
-              )}
-              {track.available && !track.youtubeId && track.spotify && (
-                <a href={track.spotify}
-                   target="_blank" rel="noopener" class="stream-chip" style="font-size:10px;padding:5px 10px;">
-                  Stream
-                </a>
-              )}
             </div>
           ))}
         </div>
@@ -109,13 +97,11 @@ const coverByName = Object.fromEntries(
         {singles.map((s) => {
           const cover = s.cover ? coverByName[s.cover] : undefined;
           const youtubeHref = s.youtubeId ? `https://www.youtube.com/watch?v=${s.youtubeId}` : undefined;
-          type Chip = { label: string; href: string };
-          const streamChips: Chip[] = s.links ? [
-            s.links.spotify  && { label: 'Spotify',     href: s.links.spotify },
-            s.links.apple    && { label: 'Apple Music', href: s.links.apple },
-            s.links.bandcamp && { label: 'Bandcamp',    href: s.links.bandcamp },
-            s.links.youtube  && { label: 'YouTube',     href: s.links.youtube },
-          ].filter((c): c is Chip => Boolean(c)) : [];
+          const streamChips = s.links ? [
+            s.links.spotify && { label: 'Spotify',       href: s.links.spotify },
+            s.links.apple   && { label: 'Apple Music',   href: s.links.apple },
+            s.links.youtube && { label: 'YouTube Music', href: s.links.youtube },
+          ].filter((c): c is StreamChip => Boolean(c)) : [];
           const art = (
             <div class="single-art">
               {cover

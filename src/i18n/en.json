@@ -1,10 +1,10 @@
 {
   "site": {
     "tagline": "Blues-soaked rock and roll from Chicago",
-    "description": "Chicago blues-rock band The Midnight Calls — new album DOS out spring 2026. Tour dates, music, and merch.",
+    "description": "Chicago blues-rock band The Midnight Calls — new album DOS streaming everywhere now. Tour dates, music, and merch.",
     "seo": {
       "about": "Meet The Midnight Calls — a Chicago blues-rock band featuring Taran de Pablos, Adam Arling, Jake Pallisard, Sean Barnes, and Chuck Harling. Classic rock with a southern touch, formed in 2022.",
-      "music": "Stream and order DOS, the debut album from The Midnight Calls. Mixed and mastered by Mike Hagler at Kingsize Sound Labs, Chicago. Available exclusively on Bandcamp.",
+      "music": "Stream DOS, the new album from The Midnight Calls, on Spotify, Apple Music and YouTube Music. Mixed and mastered by Mike Hagler at Kingsize Sound Labs, Chicago. Physical copies on Bandcamp.",
       "tour": "The Midnight Calls upcoming tour dates — live in Chicago and on their España & Portugal 2026 European tour. Tickets and info.",
       "gallery": "Live photos of The Midnight Calls performing — a Chicago blues-rock band touring the US and Europe.",
       "videos": "Watch music videos and live performance footage from The Midnight Calls, Chicago blues-rock band.",
@@ -27,11 +27,17 @@
   },
   "hero": {
     "meta": "Chicago, IL · Est. 2022 · Vol. I · Issue II",
-    "tagline": "Blues-soaked rock and roll with guitars turned up to 11 — out now on Bandcamp and at shows.",
+    "tagline": "Blues-soaked rock and roll with guitars turned up to 11 — the new album DOS is out now on all streaming platforms.",
     "orderNow": "Order Now",
+    "streamNow": "Stream Now",
     "orderComingSoon": "Digital, CD and Vinyl pre-orders coming this week",
     "moreInfo": "More Info",
     "scroll": "Scroll"
+  },
+  "releaseBanner": {
+    "eyebrow": "Out Now",
+    "headline": "DOS is streaming everywhere",
+    "body": "The new album from The Midnight Calls — nine tracks, available now on every platform."
   },
   "about": {
     "label": "The Band",
@@ -41,20 +47,20 @@
     "p1": "The Midnight Calls are a band from Chicago that plays classic-style Rock and Roll with 70s and southern rock touches. Although they are an American group, they have a singer from Spain, Taran de Pablos, who emigrated to the Windy City more than two decades ago. Alongside him are guitarists Adam Arling (The Last Vegas, Urge Overkill, Warrior Soul) and Jake Pallisard (Donnie Vie), bassist Sean Barnes, and drummer Chuck Harling.",
     "p2": "Their music is strongly influenced by the Blues and by bands like Aerosmith, The Rolling Stones, and AC/DC. With catchy melodies and guitars turned up to 11 as the main ingredients, The Midnight Calls' musical recipe doesn't try to surprise us but instead brings us those recognizable flavors of American Blues Rock served with the elegance and expertise expected of seasoned musicians who have spent half their lives on the road on stages in America and Europe.",
     "p3": "Since their formation in 2022, the band has been playing regularly, sharing the stage with bands like Living Colour, LA Guns, Jackyl, The Pat Travers Band, Enuff Z'Nuff, Sponge, Supersuckers, The Steepwater Band, Faster Pussycat, Blacktop Mojo, Cody Parks and The Dirty South and John Corabi among others.",
-    "p4": "The Midnight Calls have already released five singles: \"Whaddya,\" \"Coming Up Roses,\" \"So Cold,\" \"Since I've Been Thinking\" and their latest track, \"Objectophilia\" — the lead single off their upcoming album <em>DOS</em> to be released in spring 2026. The new album has been mixed and mastered by Mike Hagler (Wilco, The Tossers, Waco Brothers) at Kingsize Sound Labs in Chicago."
+    "p4": "The Midnight Calls have already released five singles: \"Whaddya,\" \"Coming Up Roses,\" \"So Cold,\" \"Since I've Been Thinking\" and their latest track, \"Objectophilia\" — the lead single off their new album <em>DOS</em>, now streaming everywhere. The album was mixed and mastered by Mike Hagler (Wilco, The Tossers, Waco Brothers) at Kingsize Sound Labs in Chicago."
   },
   "music": {
     "label": "New Album · 2026",
     "heading": "Music",
     "albumLabel": "The Midnight Calls",
-    "albumSub": "Spring 2026 · Kingsize Sound Labs, Chicago<br />Mixed &amp; mastered by Mike Hagler",
-    "albumBody": "<em>DOS</em> is available exclusively on Bandcamp and at shows. The full album can only be heard by ordering — individual tracks are being released to streaming one by one. Don't wait for the algorithm. Get the whole record.",
-    "orderCta": "Order DOS on Bandcamp",
+    "albumSub": "Out Now · Kingsize Sound Labs, Chicago<br />Mixed &amp; mastered by Mike Hagler",
+    "albumBody": "<em>DOS</em> is streaming everywhere now — nine tracks, start to finish. Want it on your shelf? CD and vinyl are available on Bandcamp and at shows.",
+    "orderCta": "Buy CD / Vinyl on Bandcamp",
     "orderComingSoon": "Digital, CD and Vinyl pre-orders coming this week",
-    "streamNote": "Singles available on streaming:",
+    "streamNote": "Stream the album:",
     "singlesLabel": "Singles",
     "featuredVideoLabel": "New Video · Out Now",
-    "featuredSingleLabel": "Latest Single · Out Now"
+    "featuredSingleLabel": "New Album · Out Now"
   },
   "tour": {
     "label": "Live Shows",
@@ -121,7 +127,7 @@
     "bioHeading": "About the Band",
     "bioLink": "Full biography (EN)",
     "musicHeading": "Music",
-    "musicNote": "Full album available exclusively on Bandcamp and at shows. Individual singles released to streaming monthly.",
+    "musicNote": "The full album DOS is streaming on all platforms. CD and vinyl available on Bandcamp and at shows.",
     "quotesHeading": "In the Press",
     "p1Translation": "They are one of those bands that, after seeing and hearing them, makes you think in that moment they are the best in the world.",
     "photosHeading": "Press Photos",

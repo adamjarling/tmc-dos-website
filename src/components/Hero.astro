@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { useTranslations, type Locale } from '../i18n/ui';
-import { socials } from '../data/socials';
+import { album } from '../data/album';
 import dosCover from '../assets/album-art/dos-album-cover.jpeg';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
@@ -17,12 +17,12 @@ const t = useTranslations(locale);
       <p class="hero-album">DOS</p>
       <p class="hero-sub">{t('hero.tagline')}</p>
       <div class="hero-cta">
-        <a href={socials.bandcamp} target="_blank" rel="noopener" class="btn-filled">{t('hero.orderNow')}</a>
+        <a href={album.links.spotify} target="_blank" rel="noopener" class="btn-filled">{t('hero.streamNow')}</a>
         <a href="#music" class="btn-outline">{t('hero.moreInfo')}</a>
       </div>
     </div>
     <div class="hero-art">
-      <a href={socials.bandcamp} target="_blank" rel="noopener">
+      <a href={album.links.spotify} target="_blank" rel="noopener">
         <Image src={dosCover} alt="DOS — The Midnight Calls" class="album-cover" widths={[320, 520, 1040]} />
       </a>
     </div>

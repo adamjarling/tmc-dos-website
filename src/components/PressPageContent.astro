@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import { useTranslations, type Locale } from '../i18n/ui';
 import { socials } from '../data/socials';
+import { album } from '../data/album';
 import dosAlbumCover from '../assets/album-art/dos-album-cover.jpeg';
 import classicRockLogo from '../assets/media/classic-rock-logo.png';
 import popular1Review from '../assets/media/popular1-review.jpg';
@@ -117,10 +118,10 @@ const stats = [
       ></iframe>
     </div>
     <div class="pp-stream-row">
-      <a href={socials.spotify}    target="_blank" rel="noopener" class="stream-chip">Spotify</a>
-      <a href={socials.appleMusic} target="_blank" rel="noopener" class="stream-chip">Apple Music</a>
-      <a href={socials.bandcamp}   target="_blank" rel="noopener" class="stream-chip">Bandcamp</a>
-      <a href={socials.youtube}    target="_blank" rel="noopener" class="stream-chip">YouTube</a>
+      <a href={album.links.spotify} target="_blank" rel="noopener" class="stream-chip">Spotify</a>
+      <a href={album.links.apple}   target="_blank" rel="noopener" class="stream-chip">Apple Music</a>
+      <a href={album.links.youtube} target="_blank" rel="noopener" class="stream-chip">YouTube Music</a>
+      <a href={socials.bandcamp}    target="_blank" rel="noopener" class="stream-chip">Bandcamp</a>
     </div>
     <p class="pp-music-note">{t('pressPage.musicNote')}</p>
   </div>

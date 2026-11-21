@@ -1,3 +1,5 @@
+import { albumChips } from './album';
+
 export type SocialLink = {
   name: string;
   url: string;
@@ -20,8 +22,5 @@ export const footerSocials: SocialLink[] = [
   { name: 'Bandcamp',  url: socials.bandcamp },
 ];
 
-export const streamLinks: SocialLink[] = [
-  { name: 'Spotify',     url: socials.spotify },
-  { name: 'Apple Music', url: socials.appleMusic },
-  { name: 'YouTube',     url: socials.youtube },
-];
+// Album-level streaming links (DOS).
+export const streamLinks: SocialLink[] = albumChips.map((c) => ({ name: c.label, url: c.href }));

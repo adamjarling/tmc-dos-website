@@ -1,10 +1,10 @@
 {
   "site": {
     "tagline": "Rocanrol con sabor a blues desde Chicago",
-    "description": "Banda de blues-rock de Chicago, The Midnight Calls — nuevo álbum DOS, primavera de 2026. Fechas de gira, música y merchandising.",
+    "description": "Banda de blues-rock de Chicago, The Midnight Calls — nuevo álbum DOS ya disponible en todas las plataformas. Fechas de gira, música y merchandising.",
     "seo": {
       "about": "Conoce a The Midnight Calls — banda de blues-rock de Chicago con Taran de Pablos, Adam Arling, Jake Pallisard, Sean Barnes y Chuck Harling. Rock clásico con toques sureños, desde 2022.",
-      "music": "Escucha y compra DOS, el álbum debut de The Midnight Calls. Mezclado y masterizado por Mike Hagler en Kingsize Sound Labs, Chicago. Disponible exclusivamente en Bandcamp.",
+      "music": "Escucha DOS, el nuevo álbum de The Midnight Calls, en Spotify, Apple Music y YouTube Music. Mezclado y masterizado por Mike Hagler en Kingsize Sound Labs, Chicago. Copias físicas en Bandcamp.",
       "tour": "Próximas fechas de gira de The Midnight Calls — en Chicago y en la Gira España y Portugal 2026. Entradas e información.",
       "gallery": "Fotos en directo de The Midnight Calls — banda de blues-rock de Chicago en gira por EE. UU. y Europa.",
       "videos": "Videoclips y actuaciones en directo de The Midnight Calls, banda de blues-rock de Chicago.",
@@ -27,11 +27,17 @@
   },
   "hero": {
     "meta": "Chicago, IL · Desde 2022 · Vol. I · Núm. II",
-    "tagline": "Rocanrol con sabor a blues y guitarras al 11 — disponible ya en Bandcamp y en los conciertos.",
+    "tagline": "Rocanrol con sabor a blues y guitarras al 11 — el nuevo álbum DOS ya está disponible en todas las plataformas.",
     "orderNow": "Comprar Ya",
+    "streamNow": "Escuchar Ya",
     "orderComingSoon": "Preventas digital, CD y vinilo disponibles esta semana",
     "moreInfo": "Saber Más",
     "scroll": "Desliza"
+  },
+  "releaseBanner": {
+    "eyebrow": "Ya Disponible",
+    "headline": "DOS ya suena en todas partes",
+    "body": "El nuevo álbum de The Midnight Calls — nueve temas, disponible ya en todas las plataformas."
   },
   "about": {
     "label": "La Banda",
@@ -41,20 +47,20 @@
     "p1": "The Midnight Calls son una banda de Chicago y hacen Rocanrol de estilo clásico con toques setenteros y sureños. Aún siendo un grupo americano, cuentan en sus filas con el cantante segoviano, Taran de Pablos, que emigró a la ciudad del viento hace ya más de dos décadas. A su lado se encuentran los guitarristas Adam Arling (The Last Vegas, Urge Overkill, Warrior Soul) y Jake Pallisard (Donnie Vie), el bajista Sean Barnes y el batería Chuck Harling.",
     "p2": "Su música está fuertemente influenciada por el Blues y por bandas como Aerosmith, The Rolling Stones o AC/DC. Con melodías pegadizas y guitarras al 10 como principales ingredientes, la receta musical de The Midnight Calls no trata de sorprendernos sino que nos trae esos sabores reconocibles del Blues Rock americano servidos con la elegancia y el buen hacer que se espera de músicos curtidos en mil batallas que llevan media vida haciendo carretera en escenarios de América y Europa.",
     "p3": "Desde su creación en 2022, la banda ha estado tocando regularmente, compartiendo escenario con bandas como Living Colour, LA Guns, Jackyl, The Pat Travers Band, Enuff Z'Nuff, Sponge, Supersuckers, The Steepwater Band, Faster Pussycat, Blacktop Mojo, Cody Parks and The Dirty South y John Corabi entre otras.",
-    "p4": "The Midnight Calls han lanzado ya cinco sencillos: \"Whaddya\", \"Coming Up Roses\", \"So Cold\", \"Since I've Been Thinking\" y su último tema, \"Objectophilia\", que sirve como adelanto a lo que será su nuevo álbum titulado <em>DOS</em>, que saldrá en la primavera de 2026. El álbum ha sido mezclado y masterizado por Mike Hagler (Wilco, The Tossers, Waco Brothers) en los estudios Kingsize Sound Labs de Chicago."
+    "p4": "The Midnight Calls han lanzado ya cinco sencillos: \"Whaddya\", \"Coming Up Roses\", \"So Cold\", \"Since I've Been Thinking\" y su último tema, \"Objectophilia\", que sirve como adelanto de su nuevo álbum <em>DOS</em>, ya disponible en todas las plataformas. El álbum ha sido mezclado y masterizado por Mike Hagler (Wilco, The Tossers, Waco Brothers) en los estudios Kingsize Sound Labs de Chicago."
   },
   "music": {
     "label": "Nuevo Álbum · 2026",
     "heading": "Música",
     "albumLabel": "The Midnight Calls",
-    "albumSub": "Primavera 2026 · Kingsize Sound Labs, Chicago<br />Mezclado y masterizado por Mike Hagler",
-    "albumBody": "<em>DOS</em> está disponible exclusivamente en Bandcamp y en los conciertos. El álbum completo solo se puede escuchar al pedirlo — los temas se van publicando en streaming uno a uno. No esperes al algoritmo. Hazte con el disco entero.",
-    "orderCta": "Comprar DOS en Bandcamp",
+    "albumSub": "Ya disponible · Kingsize Sound Labs, Chicago<br />Mezclado y masterizado por Mike Hagler",
+    "albumBody": "<em>DOS</em> ya está en todas las plataformas — nueve temas de principio a fin. ¿Lo quieres en tu estantería? CD y vinilo disponibles en Bandcamp y en los conciertos.",
+    "orderCta": "Comprar CD / Vinilo en Bandcamp",
     "orderComingSoon": "Preventas digital, CD y vinilo disponibles esta semana",
-    "streamNote": "Singles disponibles en streaming:",
+    "streamNote": "Escucha el álbum:",
     "singlesLabel": "Sencillos",
     "featuredVideoLabel": "Nuevo Video · Ya Disponible",
-    "featuredSingleLabel": "Último Sencillo · Ya Disponible"
+    "featuredSingleLabel": "Nuevo Álbum · Ya Disponible"
   },
   "tour": {
     "label": "Conciertos",
@@ -121,7 +127,7 @@
     "bioHeading": "La Banda",
     "bioLink": "Biografía completa (ES)",
     "musicHeading": "Música",
-    "musicNote": "Álbum completo disponible exclusivamente en Bandcamp y en conciertos. Singles individuales publicados mensualmente en plataformas de streaming.",
+    "musicNote": "El álbum completo DOS está disponible en todas las plataformas de streaming. CD y vinilo en Bandcamp y en los conciertos.",
     "quotesHeading": "En la Prensa",
     "p1Translation": "Son de esas bandas que, después de verlas y escucharlas, te hacen pensar en ese momento que son los mejores del mundo.",
     "photosHeading": "Fotos de Prensa",
