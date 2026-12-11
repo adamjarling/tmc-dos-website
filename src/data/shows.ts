@@ -1222,4 +1222,40 @@ export const shows: Show[] = [
         "https://www.ticketweb.com/event/the-cle-elum-the-midnight-reggies-banannas-shack-tickets/15042163",
     },
   },
+  {
+    datetime: "2027-03-06T20:00:00",
+    venue: {
+      name: "Liars Club",
+      city: "Chicago",
+      stateProvince: "IL",
+      country: "USA",
+      url: {
+        facebook: "https://www.facebook.com/liarsclubchicago/",
+        website: "https://www.liarsclubstore.com/",
+      },
+    },
+    url: {
+      facebook: "",
+      image: "",
+      ticket: "",
+    },
+  },
+  {
+    datetime: "2027-03-20T20:00:00",
+    venue: {
+      name: "Jamos Live",
+      city: "Mokena",
+      stateProvince: "IL",
+      country: "USA",
+      url: {
+        facebook: "https://www.facebook.com/jamoslive/",
+        website: "https://jamoslive.com/",
+      },
+    },
+    url: {
+      facebook: "",
+      image: "",
+      ticket: "",
+    },
+  },
 ];
